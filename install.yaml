@@ -23,11 +23,6 @@ project_files:
   - core-dev/memory/feedback_no_empty.md
   - core-dev/memory/feedback_ignore_agents_md.md
   - core-dev/memory/feedback_functional_tests_fast.md
-  - core-dev/memory/feedback_mr_review_comments.md
-  - core-dev/memory/feedback_review_test_cost.md
-  - core-dev/memory/feedback_manual_tests_check_coverage_first.md
-  - core-dev/memory/reference_core_mr_ci.md
-  - core-dev/memory/feedback_serialized_typed_properties.md
 
 global_files: []
 
